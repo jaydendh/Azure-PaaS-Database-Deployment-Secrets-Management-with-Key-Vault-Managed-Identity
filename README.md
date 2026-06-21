@@ -1,0 +1,1 @@
+# Azure-PaaS-Database-Deployment-Secrets-Management-with-Key-Vault-Managed-Identity
