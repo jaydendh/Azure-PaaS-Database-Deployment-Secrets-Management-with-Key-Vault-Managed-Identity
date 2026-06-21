@@ -49,10 +49,6 @@ A web server VM (`vm-web-01`) connects to a fully managed **Azure SQL Database**
 
 ---
 
-> **Note:** Screenshots are not included in this repo by default to keep it lightweight. Add your own to the `screenshots/` folder using the filenames above — see [What I Built](#what-i-built) for exactly what each one should capture.
-
----
-
 ## Prerequisites
 
 - An active Azure subscription
