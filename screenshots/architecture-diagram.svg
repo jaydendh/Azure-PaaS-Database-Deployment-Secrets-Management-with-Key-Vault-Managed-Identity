@@ -1,0 +1,46 @@
+<svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#0078D4" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="360" fill="#F7F9FB" />
+
+  <!-- Resource Group container -->
+  <rect x="30" y="30" width="700" height="300" rx="10" fill="none" stroke="#5C6B73" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="50" y="58" font-size="16" font-weight="600" fill="#3B4549">rg-lab03-jaydenh (Azure Resource Group)</text>
+
+  <!-- VM Web Box -->
+  <rect x="70" y="110" width="220" height="150" rx="8" fill="#E8F1FB" stroke="#0078D4" stroke-width="2"/>
+  <text x="180" y="140" font-size="15" font-weight="600" text-anchor="middle" fill="#0B3C5D">vm-web-01</text>
+  <text x="180" y="160" font-size="12" text-anchor="middle" fill="#3B4549">Web server VM</text>
+
+  <rect x="95" y="178" width="170" height="58" rx="6" fill="#0078D4"/>
+  <text x="180" y="202" font-size="12" font-weight="600" text-anchor="middle" fill="#FFFFFF">Managed Identity</text>
+  <text x="180" y="219" font-size="11" text-anchor="middle" fill="#E8F1FB">System-Assigned</text>
+
+  <!-- Key Vault Box -->
+  <rect x="450" y="60" width="240" height="120" rx="8" fill="#FDF2E3" stroke="#D9822B" stroke-width="2"/>
+  <text x="570" y="92" font-size="15" font-weight="600" text-anchor="middle" fill="#7A4A0B">Azure Key Vault</text>
+  <text x="570" y="112" font-size="12" text-anchor="middle" fill="#3B4549">kv-lab03-jaydenh</text>
+  <text x="570" y="135" font-size="12" text-anchor="middle" fill="#3B4549">Secret: SqlAdminPassword</text>
+  <text x="570" y="155" font-size="11" text-anchor="middle" fill="#7A4A0B">RBAC: Key Vault Secrets User → VM</text>
+
+  <!-- SQL Database Box -->
+  <rect x="450" y="200" width="240" height="120" rx="8" fill="#E9F6EC" stroke="#1E8E3E" stroke-width="2"/>
+  <text x="570" y="232" font-size="15" font-weight="600" text-anchor="middle" fill="#155724">Azure SQL Database</text>
+  <text x="570" y="252" font-size="12" text-anchor="middle" fill="#3B4549">sql-server-jaydenh</text>
+  <text x="570" y="272" font-size="12" text-anchor="middle" fill="#3B4549">Database: sqldb-app</text>
+  <text x="570" y="292" font-size="11" text-anchor="middle" fill="#155724">Tier: Basic (5 DTU)</text>
+
+  <!-- Arrows -->
+  <line x1="290" y1="195" x2="450" y2="130" stroke="#0078D4" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="335" y="150" font-size="11" fill="#3B4549">retrieves secret</text>
+
+  <line x1="290" y1="225" x2="450" y2="260" stroke="#1E8E3E" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="320" y="255" font-size="11" fill="#3B4549">authenticates &amp; connects</text>
+
+  <!-- Caption -->
+  <text x="380" y="345" font-size="12" text-anchor="middle" fill="#5C6B73">vm-web-01 uses its Managed Identity to pull the SQL password from Key Vault, then connects to Azure SQL Database — no password in code, ever.</text>
+</svg>
